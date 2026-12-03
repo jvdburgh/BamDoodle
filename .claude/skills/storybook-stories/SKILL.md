@@ -1,6 +1,6 @@
 ---
 name: storybook-stories
-description: Writing and debugging BamDoodle stories and play tests (Storybook 10, Vitest browser mode in Firefox and Chromium, a11y addon set to fail) - running one file or one browser, typed fixtures against the generated protocol, synthetic pointer events on the canvas, portals, timers, a11y failures, state that leaks between stories. Use when writing a play test or when a story passes in one browser or alone but fails elsewhere.
+description: Writing and debugging BamDoodle stories and play tests (Storybook 11, Vitest browser mode in Firefox and Chromium, a11y addon set to fail) - running one file or one browser, typed fixtures against the generated protocol, synthetic pointer events on the canvas, portals, timers, a11y failures, state that leaks between stories. Use when writing a play test or when a story passes in one browser or alone but fails elsewhere.
 paths:
   - "web/src/**/*.stories.tsx"
   - "web/.storybook/**"
