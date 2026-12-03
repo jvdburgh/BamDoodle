@@ -33,7 +33,7 @@ Use `just` (it wraps cargo and pnpm the same way CI does):
 
 - `server/`: Rust 2024, Axum, tokio. `src/protocol.rs` is the wire contract; rooms run as one task each, all state
   in memory.
-- `web/`: React 19, Vite, TypeScript 7, Tailwind 4 (tokens in `src/index.css`), Storybook 10.
+- `web/`: React 19, Vite, TypeScript 7, Tailwind 4 (tokens in `src/index.css`), Storybook 11.
   - `src/app/`: shell and routes. `src/components/<domain>/`: one home per domain with `_hooks/`, `_utils/`,
     `_types/` inside. `src/protocol/`: WebSocket client; `generated/` is ts-rs output.
 - `brand/`: logo (not AGPL, see `brand/README.md`). `words/`: word packs per language (`docs/words.md`).

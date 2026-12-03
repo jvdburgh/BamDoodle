@@ -4,3 +4,4 @@
 - [Word lists](feedback_word_list_patterns.md) — maintainer overrides; guess rivals; pack groups
 - [Log privacy](feedback_log_privacy_patterns.md) — decision 0005 fields; LogQL label cardinality
 - [Link previews](link-previews.md) — robots.txt vs room links; FAQ JSON-LD in sync
+- [Dependency bumps](feedback_dependency_bumps.md) — pnpm pinned in package.json, mise.toml AND Dockerfile; grep old versions

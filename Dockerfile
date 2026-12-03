@@ -3,7 +3,7 @@
 # Build from the repo root: `just image`.
 
 FROM node:26-slim AS web-deps
-RUN npm install -g pnpm@12.14.0
+RUN npm install -g pnpm@12.25.1
 WORKDIR /app
 COPY pnpm-lock.yaml pnpm-workspace.yaml package.json ./
 COPY web/package.json ./web/
